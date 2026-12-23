@@ -6,7 +6,6 @@ Zinger is a modern catch-phrase party game that runs in the browser and installs
 
 No accounts. No sign-up. No backend to configure. Everything except online rooms works fully offline.
 
-[![CI](https://github.com/leothefleo49/zinger-party/actions/workflows/ci.yml/badge.svg)](https://github.com/leothefleo49/zinger-party/actions/workflows/ci.yml)
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/leothefleo49/zinger-party)
 
 ![Zinger home page](docs/screenshots/home.webp)

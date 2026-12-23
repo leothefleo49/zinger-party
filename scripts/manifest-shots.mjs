@@ -1,0 +1,12 @@
+import { chromium } from 'playwright';
+import { mkdir } from 'node:fs/promises';
+await mkdir('public/screenshots', { recursive: true });
+const browser = await chromium.launch();
+const wide = await browser.newPage({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+await wide.goto('http://127.0.0.1:5173/', { waitUntil: 'networkidle' });
+await wide.screenshot({ path: 'public/screenshots/home-wide.png' });
+const narrow = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true });
+await narrow.goto('http://127.0.0.1:5173/', { waitUntil: 'networkidle' });
+await narrow.screenshot({ path: 'public/screenshots/home-narrow.png' });
+await browser.close();
+console.log('screenshots captured');
